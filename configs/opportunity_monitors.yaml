@@ -1,0 +1,35 @@
+report_output_path: reports/opportunity_monitors_weekly.md
+readiness_report_output_path: reports/opportunity_monitors_readiness.md
+readiness_json_output_path: artifacts/outputs/opportunity_monitors_readiness.json
+crypto:
+  opportunity_log_path: logs/crypto_arb_opportunities.jsonl
+  run_log_path: logs/crypto_arb_runs.jsonl
+  book_log_path: logs/crypto_arb_books.jsonl
+  replay_summary_path: artifacts/outputs/replay_crypto_summary.json
+prediction:
+  opportunity_log_path: logs/prediction_monitor_opportunities.jsonl
+  run_log_path: logs/prediction_monitor_runs.jsonl
+horizon_one_decisions:
+  - id: expand_crypto_universe
+    title: Expand crypto universe
+    prompt: Should we add more venues and pairs next week, or hold the initial crypto universe stable until replay quality improves?
+  - id: deepen_prediction_capture
+    title: Deepen prediction capture
+    prompt: Should we prioritize richer Polymarket and Kalshi state capture before adding more prediction detectors?
+  - id: tighten_monitor_thresholds
+    title: Tighten thresholds
+    prompt: Should we raise minimum edge and confidence thresholds to reduce false positives before any execution work?
+recommendation_rules:
+  min_replayable_rows: 20
+  max_false_positive_rate: 0.25
+  min_median_confidence: 0.6
+  min_prediction_market_coverage: 50
+  min_prediction_flag_types: 2
+readiness_rules:
+  crypto_min_successful_cycles: 3
+  crypto_min_books_per_cycle: 15
+  crypto_min_replayable_rows: 20
+  prediction_min_successful_cycles: 1
+  prediction_min_market_coverage: 50
+  prediction_min_detector_types: 2
+  prediction_min_matched_pairs: 1

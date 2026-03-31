@@ -1,0 +1,90 @@
+loop_interval_seconds: 3
+max_cycles: 20
+request_timeout_seconds: 10
+retry_attempts: 3
+retry_backoff_seconds: 1.0
+retry_backoff_multiplier: 2.0
+book_depth_levels: 20
+trade_sizes_usd:
+  - 100.0
+  - 500.0
+  - 2000.0
+latency_scenarios_seconds:
+  - 0.25
+  - 1.0
+  - 3.0
+scanner:
+  min_edge_bps: 5.0
+  min_confidence_score: 0.0
+  max_data_age_seconds: 10.0
+  depth_full_multiple: 2.0
+  spread_stability_scale_bps: 5.0
+  stability_window: 8
+  ranked_console_top_n: 15
+  ranked_snapshot_path: artifacts/outputs/crypto_arb_ranked_latest.json
+  confidence_weights:
+    freshness: 0.4
+    depth_adequacy: 0.35
+    spread_stability: 0.25
+paths:
+  run_log_path: logs/crypto_arb_runs.jsonl
+  book_log_path: logs/crypto_arb_books.jsonl
+  opportunity_log_path: logs/crypto_arb_opportunities.jsonl
+  current_snapshot_path: data/processed/crypto_orderbooks_current.parquet
+  snapshot_dir: data/processed/crypto_orderbooks_snapshots
+  raw_payload_path: data/raw/crypto_arb/current_orderbooks.json
+venues:
+  coinbase:
+    api_type: coinbase
+    ccxt_id: coinbaseexchange
+    taker_fee_bps: 40
+    slippage_buffer_bps: 5
+    fixed_buffer: 0.0
+  kraken:
+    api_type: kraken
+    ccxt_id: kraken
+    taker_fee_bps: 40
+    slippage_buffer_bps: 5
+    fixed_buffer: 0.0
+  binance:
+    api_type: binance
+    ccxt_id: binance
+    taker_fee_bps: 10
+    slippage_buffer_bps: 5
+    fixed_buffer: 0.0
+pairs:
+  - pair_id: BTC/USDT
+    base: BTC
+    quote: USDT
+    symbols:
+      coinbase: BTC-USDT
+      kraken: XBT/USDT
+      binance: BTCUSDT
+  - pair_id: ETH/USDT
+    base: ETH
+    quote: USDT
+    symbols:
+      coinbase: ETH-USDT
+      kraken: ETH/USDT
+      binance: ETHUSDT
+  - pair_id: SOL/USDT
+    base: SOL
+    quote: USDT
+    symbols:
+      coinbase: SOL-USDT
+      kraken: SOL/USDT
+      binance: SOLUSDT
+  - pair_id: XRP/USDT
+    base: XRP
+    quote: USDT
+    symbols:
+      coinbase: XRP-USDT
+      kraken: XRP/USDT
+      binance: XRPUSDT
+  - pair_id: DOGE/USDT
+    base: DOGE
+    quote: USDT
+    symbols:
+      coinbase: DOGE-USDT
+      kraken: DOGE/USDT
+      binance: DOGEUSDT

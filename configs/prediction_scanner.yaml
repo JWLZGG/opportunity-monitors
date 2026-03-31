@@ -1,0 +1,50 @@
+loop_interval_seconds: 60
+max_cycles: 360
+retry_attempts: 3
+retry_backoff_seconds: 2.0
+retry_backoff_multiplier: 2.0
+kalshi_limit: 1000
+kalshi_max_pages: 5
+kalshi_max_markets: 3000
+simulate_kalshi_fail_once: false
+polymarket_current_page_limit: 500
+polymarket_current_max_markets: 2500
+polymarket_current_paginate: true
+crossvenue_polymarket_current_page_limit: 500
+crossvenue_polymarket_current_max_markets: 10000
+crossvenue_polymarket_current_paginate: true
+prediction_market_min_total_markets: 50
+crossvenue_kalshi_limit: 1000
+crossvenue_kalshi_max_pages: 10
+crossvenue_kalshi_max_markets: 10000
+
+venues:
+  polymarket:
+    taker_fee_bps: 0
+    slippage_buffer_bps: 50
+    fixed_buffer: 0.0
+
+  kalshi:
+    taker_fee_bps: 25
+    slippage_buffer_bps: 50
+    fixed_buffer: 0.0
+
+scanner:
+  min_edge_bps: 100
+  default_target_size: 100
+  # Week 3: ranked review (console + optional snapshot for dashboards)
+  ranked_console_top_n: 25
+  ranked_snapshot_path: artifacts/outputs/scanner_ranked_latest.json
+
+paths:
+  run_log_path: logs/prediction_monitor_runs.jsonl
+  opportunity_log_path: logs/prediction_monitor_opportunities.jsonl
+  ranked_snapshot_path: artifacts/outputs/prediction_monitor_ranked_latest.json
+
+log_path_complement_polymarket: logs/polymarket_complement_runs.jsonl
+polymarket_orderbook_limit_markets: 100
+polymarket_complement_limit_markets: 50
+polymarket_complement_target_size: 10.0
+polymarket_complement_threshold_bps: 10.0
+kalshi_complement_target_size: 100.0
+kalshi_complement_threshold_bps: 100.0

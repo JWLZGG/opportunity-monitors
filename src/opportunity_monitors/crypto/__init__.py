@@ -1,0 +1,1 @@
+"""Crypto arbitrage monitor package."""

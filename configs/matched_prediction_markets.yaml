@@ -1,0 +1,404 @@
+seed_pairs: []
+pairs:
+- pair_id: cooper_flagg_rebounds_o_u_6_5_kxnbareb_26mar30mindal_dalcflagg32_6
+  label: 'Cooper Flagg: Rebounds O/U 6.5'
+  polymarket:
+    market_id: '1263683'
+    side: 'yes'
+  kalshi:
+    ticker: KXNBAREB-26MAR30MINDAL-DALCFLAGG32-6
+    side: 'yes'
+- pair_id: max_christie_assists_o_u_2_5_kxnbaast_26mar30mindal_dalmchristie00_2
+  label: 'Max Christie: Assists O/U 2.5'
+  polymarket:
+    market_id: '1263697'
+    side: 'yes'
+  kalshi:
+    ticker: KXNBAAST-26MAR30MINDAL-DALMCHRISTIE00-2
+    side: 'yes'
+- pair_id: max_christie_rebounds_o_u_3_5_kxnbareb_26mar30mindal_dalmchristie00_3
+  label: 'Max Christie: Rebounds O/U 3.5'
+  polymarket:
+    market_id: '1263690'
+    side: 'yes'
+  kalshi:
+    ticker: KXNBAREB-26MAR30MINDAL-DALMCHRISTIE00-3
+    side: 'yes'
+- pair_id: will_alex_pelbath_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
+  label: Will Alex Pelbath be the Republican Nominee for SC-01?
+  polymarket:
+    market_id: '960228'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_beyonc_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
+  label: Will Beyoncé be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995711'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-THE
+    side: 'yes'
+- pair_id: will_beyonc_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
+  label: Will Beyoncé be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995711'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+    side: 'yes'
+- pair_id: will_beyonc_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
+  label: Will Beyoncé be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995711'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+    side: 'yes'
+- pair_id: will_dan_brown_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
+  label: Will Dan Brown be the Republican Nominee for SC-01?
+  polymarket:
+    market_id: '960230'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_drake_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
+  label: Will Drake be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995704'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-THE
+    side: 'yes'
+- pair_id: will_drake_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
+  label: Will Drake be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995704'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+    side: 'yes'
+- pair_id: will_drake_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
+  label: Will Drake be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995704'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+    side: 'yes'
+- pair_id: will_jack_ellison_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
+  label: Will Jack Ellison be the Republican Nominee for SC-01?
+  polymarket:
+    market_id: '960224'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_jay_byars_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
+  label: Will Jay Byars be the Republican Nominee for SC-01?
+  polymarket:
+    market_id: '960222'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_justin_myers_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
+  label: Will Justin Myers be the Republican Nominee for SC-01?
+  polymarket:
+    market_id: '960227'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_logan_cunningham_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
+  label: Will Logan Cunningham be the Republican Nominee for SC-01?
+  polymarket:
+    market_id: '960223'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_mark_brnovich_be_the_republican_nominee_for_az_01_kxsc01r_26_msan
+  label: Will Mark Brnovich be the Republican nominee for AZ-01?
+  polymarket:
+    market_id: '704346'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_mark_smith_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
+  label: Will Mark Smith be the Republican Nominee for SC-01?
+  polymarket:
+    market_id: '960229'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_nicolai_hojgaard_win_the_2026_masters_tournament_kxpgatour_mast26_nhoj
+  label: Will Nicolai Hojgaard win the 2026 Masters tournament?
+  polymarket:
+    market_id: '568676'
+    side: 'yes'
+  kalshi:
+    ticker: KXPGATOUR-MAST26-NHOJ
+    side: 'yes'
+- pair_id: will_sam_mccown_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
+  label: Will Sam McCown be the Republican Nominee for SC-01?
+  polymarket:
+    market_id: '960226'
+    side: 'yes'
+  kalshi:
+    ticker: KXSC01R-26-MSAN
+    side: 'yes'
+- pair_id: will_the_weeknd_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
+  label: Will The Weeknd be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995705'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-THE
+    side: 'yes'
+- pair_id: will_the_weeknd_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
+  label: Will The Weeknd be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995705'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+    side: 'yes'
+- pair_id: will_the_weeknd_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
+  label: Will The Weeknd be the top Spotify artist for 2026?
+  polymarket:
+    market_id: '995705'
+    side: 'yes'
+  kalshi:
+    ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+    side: 'yes'
+candidate_pairs_manual_review:
+- pair_id: will_aaron_rai_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Aaron Rai win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568671'
+  polymarket_question: Will Aaron Rai win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_adam_scott_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Adam Scott win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568669'
+  polymarket_question: Will Adam Scott win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_akshay_bhatia_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Akshay Bhatia win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568656'
+  polymarket_question: Will Akshay Bhatia win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_anthony_dilorenzo_be_the_republican_nominee_for_nh_01_kxsc01r_26_msan
+  label: Will Anthony DiLorenzo be the Republican Nominee for NH-01?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '960186'
+  polymarket_question: Will Anthony DiLorenzo be the Republican Nominee for NH-01?
+  kalshi_ticker: KXSC01R-26-MSAN
+  kalshi_question: Will Mark Sanford be the Republican nominee for SC-01?
+  side: 'yes'
+- pair_id: will_bad_bunny_be_the_top_spotify_artist_for_2026_kxtopartist_26b_bts
+  label: Will Bad Bunny be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995702'
+  polymarket_question: Will Bad Bunny be the top Spotify artist for 2026?
+  kalshi_ticker: KXTOPARTIST-26B-BTS
+  kalshi_question: Who will be the top Spotify artist this year?
+  side: 'yes'
+- pair_id: will_bad_bunny_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
+  label: Will Bad Bunny be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995702'
+  polymarket_question: Will Bad Bunny be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-THE
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'
+- pair_id: will_bad_bunny_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
+  label: Will Bad Bunny be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995702'
+  polymarket_question: Will Bad Bunny be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'
+- pair_id: will_bad_bunny_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
+  label: Will Bad Bunny be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995702'
+  polymarket_question: Will Bad Bunny be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'
+- pair_id: will_beyonc_be_the_top_spotify_artist_for_2026_kxtopartist_26b_bts
+  label: Will Beyoncé be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995711'
+  polymarket_question: Will Beyoncé be the top Spotify artist for 2026?
+  kalshi_ticker: KXTOPARTIST-26B-BTS
+  kalshi_question: Who will be the top Spotify artist this year?
+  side: 'yes'
+- pair_id: will_billy_horschel_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Billy Horschel win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568673'
+  polymarket_question: Will Billy Horschel win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_brandon_sowers_be_the_republican_nominee_for_az_01_kxsc01r_26_msan
+  label: Will Brandon Sowers be the Republican nominee for AZ-01?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '704352'
+  polymarket_question: Will Brandon Sowers be the Republican nominee for AZ-01?
+  kalshi_ticker: KXSC01R-26-MSAN
+  kalshi_question: Will Mark Sanford be the Republican nominee for SC-01?
+  side: 'yes'
+- pair_id: will_brian_cole_be_the_republican_nominee_for_nh_01_kxsc01r_26_msan
+  label: Will Brian Cole be the Republican Nominee for NH-01?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '960185'
+  polymarket_question: Will Brian Cole be the Republican Nominee for NH-01?
+  kalshi_ticker: KXSC01R-26-MSAN
+  kalshi_question: Will Mark Sanford be the Republican nominee for SC-01?
+  side: 'yes'
+- pair_id: will_brian_harman_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Brian Harman win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568680'
+  polymarket_question: Will Brian Harman win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_brooks_koepka_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Brooks Koepka win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568638'
+  polymarket_question: Will Brooks Koepka win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_bruno_mars_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
+  label: Will Bruno Mars be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995707'
+  polymarket_question: Will Bruno Mars be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-THE
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'
+- pair_id: will_bruno_mars_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
+  label: Will Bruno Mars be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995707'
+  polymarket_question: Will Bruno Mars be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'
+- pair_id: will_bruno_mars_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
+  label: Will Bruno Mars be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995707'
+  polymarket_question: Will Bruno Mars be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'
+- pair_id: will_bryson_dechambeau_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Bryson Dechambeau win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568631'
+  polymarket_question: Will Bryson Dechambeau win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_bubba_watson_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Bubba Watson win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568684'
+  polymarket_question: Will Bubba Watson win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_byeong_hun_an_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Byeong Hun An win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568682'
+  polymarket_question: Will Byeong Hun An win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_cameron_smith_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Cameron Smith win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568644'
+  polymarket_question: Will Cameron Smith win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_cameron_young_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
+  label: Will Cameron Young win the 2026 Masters tournament?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '568668'
+  polymarket_question: Will Cameron Young win the 2026 Masters tournament?
+  kalshi_ticker: KXPGATOUR-MAST26-GWOO
+  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  side: 'yes'
+- pair_id: will_chappell_roan_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
+  label: Will Chappell Roan be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995710'
+  polymarket_question: Will Chappell Roan be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-THE
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'
+- pair_id: will_chappell_roan_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
+  label: Will Chappell Roan be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995710'
+  polymarket_question: Will Chappell Roan be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'
+- pair_id: will_chappell_roan_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
+  label: Will Chappell Roan be the top Spotify artist for 2026?
+  confidence: manual_review
+  reason: same family with moderate normalized-token overlap
+  polymarket_market_id: '995710'
+  polymarket_question: Will Chappell Roan be the top Spotify artist for 2026?
+  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  side: 'yes'

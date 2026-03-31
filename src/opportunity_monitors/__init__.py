@@ -1,0 +1,1 @@
+"""Standalone opportunity monitors package."""
