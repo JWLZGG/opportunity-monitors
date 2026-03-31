@@ -15,7 +15,7 @@ The design goal is measurable, replayable detection with no live trading in v1. 
 ## Project status
 
 This repo now contains a first-class crypto monitor plus a first-class prediction-market monitor.
-The crypto path has replay support today; the prediction path focuses on live capture, executable flagging, and shared reporting.
+The crypto path has replay support today; the prediction path focuses on live capture, executable flagging and shared reporting.
 
 ## Layout
 
