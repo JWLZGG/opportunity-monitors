@@ -33,6 +33,14 @@ def test_generate_weekly_report():
                 "by_latency": [{"latency_seconds": 1.0, "false_positive_rate": 0.2}],
             },
         )
+        write_json(
+            artifacts_dir / "replay_prediction_summary.json",
+            {
+                "replayable_rows": 4,
+                "half_life_seconds": 5.0,
+                "by_latency": [{"latency_seconds": 1.0, "false_positive_rate": 0.1}],
+            },
+        )
 
         config_path = scratch / "opportunity_monitors.yaml"
         config_path.write_text(
@@ -44,6 +52,7 @@ crypto:
 prediction:
   opportunity_log_path: logs/prediction_monitor_opportunities.jsonl
   run_log_path: logs/prediction_monitor_runs.jsonl
+  replay_summary_path: artifacts/outputs/replay_prediction_summary.json
 horizon_one_decisions:
   - id: expand_crypto_universe
     prompt: Should we expand?
@@ -70,6 +79,7 @@ recommendation_rules:
         assert "Crypto flags" in text
         assert "Prediction-market monitor" in text
         assert "Cross-venue flags" in text
+        assert "Prediction replayable rows: 4" in text
         assert "Should we expand?" in text
     finally:
         shutil.rmtree(scratch, ignore_errors=True)

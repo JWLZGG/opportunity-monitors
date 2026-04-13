@@ -28,6 +28,9 @@ build_prediction_dataset:
 replay_crypto:
 	python main.py replay-crypto
 
+replay_prediction:
+	python main.py replay-prediction
+
 weekly_report:
 	python main.py weekly-report
 

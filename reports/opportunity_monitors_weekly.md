@@ -1,15 +1,16 @@
 # Opportunity Monitors Weekly Report
 
-Report date: 2026-03-31 UTC
+Report date: 2026-04-13 UTC
 
 ## Executive summary
 
 - Crypto flags: 12
 - Crypto replayable rows: 36
 - Crypto false-positive rate near 1 second: 1.0
-- Prediction flags: 6
+- Prediction flags: 66
 - Prediction max market coverage: 19591
-- Prediction latest matched pairs: 22
+- Prediction latest matched pairs: 61
+- Prediction replayable rows: 9
 
 ## Crypto arbitrage monitor
 
@@ -22,15 +23,17 @@ Report date: 2026-03-31 UTC
 
 ## Prediction-market monitor
 
-- Avg net edge: 0.042538
-- P95 net edge: 0.06535
-- Cross-venue flags: 4
+- Avg net edge: 0.17766
+- P95 net edge: 0.469653
+- Cross-venue flags: 60
 - Complement flags: 2
-- Latest market coverage: 19591
-- Latest Polymarket orderbook markets: 16
-- Coverage-target-met runs: 5 of 7
-- Flag types: [('cross_venue_divergence', 4), ('complement_sanity', 2)]
-- Top markets by flags: [('btc-above-100k', 2), ('election-yes-no', 2), ('will_drake_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the', 2)]
+- Latest market coverage: 19564
+- Latest Polymarket orderbook markets: 50
+- Coverage-target-met runs: 10 of 13
+- False-positive rate near 1 second: 0.0
+- Opportunity half-life (seconds): None
+- Flag types: [('cross_venue_divergence', 60), ('basket_constraint', 4), ('complement_sanity', 2)]
+- Top markets by flags: [('dem_nom_2028', 4), ('will_adam_miller_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_kbasamil', 4), ('will_rafael_l_pez_aliaga_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_calvrali', 4), ('will_rafael_l_pez_aliaga_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_rbelrali', 4), ('will_spencer_pratt_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_sprarhua', 4)]
 
 ## Horizon One decisions
 
@@ -40,6 +43,6 @@ Report date: 2026-03-31 UTC
 
 ## Notes
 
-- Crypto false-positive rate and half-life currently come from the replayable crypto order book log.
-- Prediction logs now feed the shared weekly report, but latency replay is still only implemented for crypto in this repo.
+- Crypto false-positive rate and half-life come from replayed crypto order book snapshots.
+- Prediction false-positive rate and half-life come from replayed prediction monitor snapshots when replayable rows exist.
 - Horizon One decision prompts are editable in `configs/opportunity_monitors.yaml`.

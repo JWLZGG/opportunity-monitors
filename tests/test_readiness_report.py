@@ -58,6 +58,14 @@ def test_generate_readiness_report():
             + "\n",
             encoding="utf-8",
         )
+        write_json(
+            artifacts_dir / "replay_prediction_summary.json",
+            {
+                "replayable_rows": 3,
+                "half_life_seconds": 5.0,
+                "by_latency": [{"latency_seconds": 1.0, "false_positive_rate": 0.2}],
+            },
+        )
 
         config_path = scratch / "opportunity_monitors.yaml"
         config_path.write_text(
@@ -72,6 +80,7 @@ crypto:
 prediction:
   run_log_path: logs/prediction_monitor_runs.jsonl
   opportunity_log_path: logs/prediction_monitor_opportunities.jsonl
+  replay_summary_path: artifacts/outputs/replay_prediction_summary.json
 readiness_rules:
   crypto_min_successful_cycles: 3
   crypto_min_books_per_cycle: 15
@@ -80,6 +89,7 @@ readiness_rules:
   prediction_min_market_coverage: 50
   prediction_min_detector_types: 2
   prediction_min_matched_pairs: 1
+  prediction_min_replayable_rows: 1
 """.strip(),
             encoding="utf-8",
         )
@@ -98,5 +108,6 @@ readiness_rules:
         assert payload["overall"]["definition_of_done_tracking"] is True
         assert payload["crypto"]["ready_for_execution_validation"] is True
         assert payload["prediction"]["ready_for_capture_validation"] is True
+        assert payload["prediction"]["replay_evidence_ready"] is True
     finally:
         shutil.rmtree(scratch, ignore_errors=True)

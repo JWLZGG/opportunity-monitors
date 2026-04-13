@@ -17,6 +17,10 @@ prediction_market_min_total_markets: 50
 crossvenue_kalshi_limit: 1000
 crossvenue_kalshi_max_pages: 10
 crossvenue_kalshi_max_markets: 10000
+replay_latency_scenarios_seconds:
+  - 1.0
+  - 5.0
+  - 10.0
 
 venues:
   polymarket:
@@ -48,3 +52,9 @@ polymarket_complement_target_size: 10.0
 polymarket_complement_threshold_bps: 10.0
 kalshi_complement_target_size: 100.0
 kalshi_complement_threshold_bps: 100.0
+basket_target_size: 1.0
+basket_threshold_bps: 10.0
+basket_family_specs:
+  - family_id: dem_nom_2028
+    label: 2028 Democratic Presidential Nomination
+    question_regex: '^Will .+ win the 2028 Democratic presidential nomination\?$'

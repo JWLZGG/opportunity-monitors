@@ -127,7 +127,7 @@ def normalize_orderbook(
     }
 
 
-def _snapshot_name(snapshot_ts_utc: str | None = None) -> str:
+def _snapshot_name(snapshot_ts_utc: str | None = None, snapshot_label: str | None = None) -> str:
     if snapshot_ts_utc is None:
         snapshot_ts_utc = datetime.now(UTC).isoformat()
 
@@ -137,13 +137,21 @@ def _snapshot_name(snapshot_ts_utc: str | None = None) -> str:
         .replace("+00:00", "Z")
         .replace(".", "")
     )
-    return f"polymarket_orderbooks_{stamp}.parquet"
+    label = ""
+    if snapshot_label:
+        normalized = "".join(
+            ch.lower() if ch.isalnum() else "_" for ch in str(snapshot_label).strip()
+        ).strip("_")
+        if normalized:
+            label = f"_{normalized}"
+    return f"polymarket_orderbooks_{stamp}{label}.parquet"
 
 
 def run_polymarket_orderbook_ingestion(
     limit_markets: int | None = 100,
     market_ids: list[str] | None = None,
     snapshot_ts_utc: str | None = None,
+    snapshot_label: str | None = None,
     persist_snapshot_copy: bool = True,
 ) -> dict[str, str]:
     ensure_dir(RAW_DIR)
@@ -214,7 +222,7 @@ def run_polymarket_orderbook_ingestion(
 
     snapshot_path = PROCESSED_PATH
     if persist_snapshot_copy:
-        snapshot_path = SNAPSHOT_DIR / _snapshot_name(snapshot_ts_utc)
+        snapshot_path = SNAPSHOT_DIR / _snapshot_name(snapshot_ts_utc, snapshot_label)
         shutil.copyfile(PROCESSED_PATH, snapshot_path)
 
     print(f"[OK] Saved raw orderbook payloads to {RAW_DIR / 'current_orderbooks.json'}")

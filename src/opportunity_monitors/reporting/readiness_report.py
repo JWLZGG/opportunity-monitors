@@ -157,6 +157,14 @@ def _prediction_readiness(base_dir: Path, config: dict[str, Any], rules: dict[st
     flag_rows = read_jsonl(
         base_dir / str(prediction_cfg.get("opportunity_log_path", "logs/prediction_monitor_opportunities.jsonl"))
     )
+    replay_summary = read_json(
+        base_dir / str(
+            prediction_cfg.get(
+                "replay_summary_path",
+                "artifacts/outputs/replay_prediction_summary.json",
+            )
+        )
+    )
 
     successful_cycles, failed_cycles = _successful_prediction_cycles(run_rows)
     coverage_values = [
@@ -178,11 +186,17 @@ def _prediction_readiness(base_dir: Path, config: dict[str, Any], rules: dict[st
     min_market_coverage = int(rules.get("prediction_min_market_coverage", 50))
     min_detector_types = int(rules.get("prediction_min_detector_types", 2))
     min_matched_pairs = int(rules.get("prediction_min_matched_pairs", 1))
+    min_replayable_rows = int(rules.get("prediction_min_replayable_rows", 1))
+
+    replayable_rows = int((replay_summary or {}).get("replayable_rows", 0))
+    false_positive_rate_1s = _nearest_false_positive_rate(replay_summary)
+    half_life_seconds = (replay_summary or {}).get("half_life_seconds")
 
     run_evidence_ready = successful_cycles >= min_successful_cycles
     coverage_ready = max(coverage_values, default=0) >= min_market_coverage
     detector_diversity_ready = len(flag_types) >= min_detector_types
     matched_pairs_ready = max(matched_pair_values, default=0) >= min_matched_pairs
+    replay_evidence_ready = replayable_rows >= min_replayable_rows
 
     return {
         "cycles_total": len(run_rows),
@@ -196,18 +210,27 @@ def _prediction_readiness(base_dir: Path, config: dict[str, Any], rules: dict[st
         "max_matched_pairs_total": max(matched_pair_values, default=0),
         "flag_type_count": len(flag_types),
         "flag_type_breakdown": sorted(flag_types.items(), key=lambda item: (-item[1], item[0])),
+        "replayable_rows": replayable_rows,
+        "false_positive_rate_1s": false_positive_rate_1s,
+        "half_life_seconds": half_life_seconds,
         "run_evidence_ready": run_evidence_ready,
         "coverage_ready": coverage_ready,
         "matched_pairs_ready": matched_pairs_ready,
         "detector_diversity_ready": detector_diversity_ready,
+        "replay_evidence_ready": replay_evidence_ready,
         "ready_for_capture_validation": (
-            run_evidence_ready and coverage_ready and matched_pairs_ready and detector_diversity_ready
+            run_evidence_ready
+            and coverage_ready
+            and matched_pairs_ready
+            and detector_diversity_ready
+            and replay_evidence_ready
         ),
         "targets": {
             "min_successful_cycles": min_successful_cycles,
             "min_market_coverage": min_market_coverage,
             "min_detector_types": min_detector_types,
             "min_matched_pairs": min_matched_pairs,
+            "min_replayable_rows": min_replayable_rows,
         },
     }
 
@@ -234,6 +257,11 @@ def _next_actions(crypto: dict[str, Any], prediction: dict[str, Any]) -> list[st
         actions.append(
             "Improve matched-pair discovery so the live run consistently finds at least "
             f"{prediction['targets']['min_matched_pairs']} matched cross-venue pair."
+        )
+    if not prediction["replay_evidence_ready"]:
+        actions.append(
+            "Generate replayable prediction evidence and rerun prediction replay until replayable rows reach at least "
+            f"{prediction['targets']['min_replayable_rows']}."
         )
     if not prediction["detector_diversity_ready"]:
         actions.append(
@@ -298,6 +326,9 @@ def build_readiness_markdown(payload: dict[str, Any]) -> str:
         f"- Latest market coverage: {prediction['latest_market_coverage']}",
         f"- Max market coverage: {prediction['max_market_coverage']}",
         f"- Latest matched pairs: {prediction['latest_matched_pairs_total']}",
+        f"- Replayable rows: {prediction['replayable_rows']}",
+        f"- False-positive rate near 1 second: {prediction['false_positive_rate_1s']}",
+        f"- Opportunity half-life (seconds): {prediction['half_life_seconds']}",
         f"- Flag types: {prediction['flag_type_breakdown']}",
         "",
         "## Gates",
@@ -307,6 +338,7 @@ def build_readiness_markdown(payload: dict[str, Any]) -> str:
         f"- Prediction run evidence: {_bool_status(prediction['run_evidence_ready'])}",
         f"- Prediction coverage: {_bool_status(prediction['coverage_ready'])}",
         f"- Prediction matched pairs: {_bool_status(prediction['matched_pairs_ready'])}",
+        f"- Prediction replay evidence: {_bool_status(prediction['replay_evidence_ready'])}",
         f"- Prediction detector diversity: {_bool_status(prediction['detector_diversity_ready'])}",
         "",
         "## Next Actions",

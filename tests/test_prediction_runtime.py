@@ -79,11 +79,24 @@ def test_run_live_cycle_uses_crossvenue_specific_ingest_settings(monkeypatch):
             "paginate": paginate,
         }
 
-    def fake_run_kalshi_current_ingestion(*, limit, max_pages, max_markets):
+    def fake_run_kalshi_current_ingestion(
+        *,
+        limit,
+        max_pages,
+        max_markets,
+        snapshot_ts_utc,
+        persist_snapshot_copy,
+    ):
         calls["kalshi"] = {
             "limit": limit,
             "max_pages": max_pages,
             "max_markets": max_markets,
+            "snapshot_ts_utc": snapshot_ts_utc,
+            "persist_snapshot_copy": persist_snapshot_copy,
+        }
+        return {
+            "current_output_path": "data/processed/kalshi_markets_current.parquet",
+            "snapshot_output_path": "data/processed/kalshi_markets_current_snapshots/kalshi_markets_current_20260331T000000Z.parquet",
         }
 
     monkeypatch.setattr(
@@ -142,4 +155,6 @@ def test_run_live_cycle_uses_crossvenue_specific_ingest_settings(monkeypatch):
         "limit": 1500,
         "max_pages": 9,
         "max_markets": 12000,
+        "snapshot_ts_utc": "2026-03-31T00:00:00Z",
+        "persist_snapshot_copy": True,
     }

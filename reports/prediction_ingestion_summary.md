@@ -6,20 +6,20 @@
 - Ingestion run this command: True
 - Ingestion limit: 20000
 - Ingestion offset: 10000
-- Raw rows: 500
-- Closed rows: 500
-- Timestamp-sane rows: 489
-- Resolved rows: 489
-- Volume-filtered rows: 470
+- Raw rows: 1000
+- Closed rows: 1000
+- Timestamp-sane rows: 965
+- Resolved rows: 964
+- Volume-filtered rows: 910
 - Stratified rows: 120
 
 ## Stratified Category Breakdown
 
 | Category | Rows |
 |---|---:|
-| Business/Tech | 5 |
-| Crypto | 21 |
-| Culture/Entertainment | 8 |
-| Other | 30 |
-| Politics | 36 |
+| Business/Tech | 6 |
+| Crypto | 22 |
+| Culture/Entertainment | 21 |
+| Other | 28 |
+| Politics | 23 |
 | Sports | 20 |

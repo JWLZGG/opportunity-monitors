@@ -5,6 +5,7 @@ import argparse
 from opportunity_monitors.crypto.replay import run_crypto_replay
 from opportunity_monitors.crypto.runtime import run_crypto_monitor
 from opportunity_monitors.prediction.dataset import build_prediction_ingestion_dataset
+from opportunity_monitors.prediction.replay import run_prediction_replay
 from opportunity_monitors.prediction.runtime import run_prediction_monitor
 from opportunity_monitors.reporting.readiness_report import generate_readiness_report
 from opportunity_monitors.reporting.weekly_report import generate_weekly_report
@@ -18,6 +19,7 @@ def build_parser() -> argparse.ArgumentParser:
             "run-crypto",
             "run-prediction",
             "replay-crypto",
+            "replay-prediction",
             "weekly-report",
             "readiness-report",
             "build-prediction-dataset",
@@ -43,6 +45,8 @@ def main() -> None:
         run_prediction_monitor(mode=args.mode)
     elif args.command == "replay-crypto":
         run_crypto_replay()
+    elif args.command == "replay-prediction":
+        run_prediction_replay()
     elif args.command == "weekly-report":
         output_path = generate_weekly_report()
         print(f"[OK] Wrote weekly report to {output_path}")

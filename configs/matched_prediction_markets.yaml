@@ -1,404 +1,785 @@
 seed_pairs: []
 pairs:
-- pair_id: cooper_flagg_rebounds_o_u_6_5_kxnbareb_26mar30mindal_dalcflagg32_6
-  label: 'Cooper Flagg: Rebounds O/U 6.5'
+- pair_id: will_adam_miller_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_spraamil
+  label: Will Adam Miller win the 2026 Los Angeles mayoral election?
   polymarket:
-    market_id: '1263683'
+    market_id: '629041'
     side: 'yes'
   kalshi:
-    ticker: KXNBAREB-26MAR30MINDAL-DALCFLAGG32-6
+    ticker: KXLAMAYORMATCHUP-26JUN-SPRAAMIL
     side: 'yes'
-- pair_id: max_christie_assists_o_u_2_5_kxnbaast_26mar30mindal_dalmchristie00_2
-  label: 'Max Christie: Assists O/U 2.5'
+- pair_id: will_adam_miller_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_nramamil
+  label: Will Adam Miller win the 2026 Los Angeles mayoral election?
   polymarket:
-    market_id: '1263697'
+    market_id: '629041'
     side: 'yes'
   kalshi:
-    ticker: KXNBAAST-26MAR30MINDAL-DALMCHRISTIE00-2
+    ticker: KXLAMAYORMATCHUP-26JUN-NRAMAMIL
     side: 'yes'
-- pair_id: max_christie_rebounds_o_u_3_5_kxnbareb_26mar30mindal_dalmchristie00_3
-  label: 'Max Christie: Rebounds O/U 3.5'
+- pair_id: will_adam_miller_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_kbasamil
+  label: Will Adam Miller win the 2026 Los Angeles mayoral election?
   polymarket:
-    market_id: '1263690'
+    market_id: '629041'
     side: 'yes'
   kalshi:
-    ticker: KXNBAREB-26MAR30MINDAL-DALMCHRISTIE00-3
+    ticker: KXLAMAYORMATCHUP-26JUN-KBASAMIL
     side: 'yes'
-- pair_id: will_alex_pelbath_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
-  label: Will Alex Pelbath be the Republican Nominee for SC-01?
+- pair_id: will_aldo_rebelo_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Aldo Rebelo finish in second place in the first round of the 2026 Brazilian
+    presidential election?
   polymarket:
-    market_id: '960228'
+    market_id: '1365866'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_beyonc_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
-  label: Will Beyoncé be the top Spotify artist for 2026?
+- pair_id: will_aldo_rebelo_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Aldo Rebelo finish in third place in the first round of the 2026 Brazilian
+    presidential election?
   polymarket:
-    market_id: '995711'
+    market_id: '1365900'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-THE
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_beyonc_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
-  label: Will Beyoncé be the top Spotify artist for 2026?
+- pair_id: will_antonio_villaraigosa_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_avil
+  label: Will Antonio Villaraigosa advance from the 2026 California Governor primary
+    election?
   polymarket:
-    market_id: '995711'
+    market_id: '825453'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+    ticker: KXCAGOV3RD-26JUN02-3-AVIL
     side: 'yes'
-- pair_id: will_beyonc_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
-  label: Will Beyoncé be the top Spotify artist for 2026?
+- pair_id: will_camilo_santana_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Camilo Santana finish in second place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '995711'
+    market_id: '1365864'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_dan_brown_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
-  label: Will Dan Brown be the Republican Nominee for SC-01?
+- pair_id: will_camilo_santana_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Camilo Santana finish in third place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '960230'
+    market_id: '1365898'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_drake_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
-  label: Will Drake be the top Spotify artist for 2026?
+- pair_id: will_carlos_roberto_massa_j_nior_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Carlos Roberto Massa Júnior finish in second place in the first round
+    of the 2026 Brazilian presidential election?
   polymarket:
-    market_id: '995704'
+    market_id: '1365859'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-THE
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_drake_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
-  label: Will Drake be the top Spotify artist for 2026?
+- pair_id: will_carlos_roberto_massa_j_nior_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Carlos Roberto Massa Júnior finish in third place in the first round
+    of the 2026 Brazilian presidential election?
   polymarket:
-    market_id: '995704'
+    market_id: '1365893'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_drake_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
-  label: Will Drake be the top Spotify artist for 2026?
+- pair_id: will_carlos_lvarez_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_calvjnie
+  label: Will Carlos Álvarez win the 2026 Peruvian presidential election?
   polymarket:
-    market_id: '995704'
+    market_id: '947271'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+    ticker: KXPERUPRESMATCHUP-26APR-CALVJNIE
     side: 'yes'
-- pair_id: will_jack_ellison_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
-  label: Will Jack Ellison be the Republican Nominee for SC-01?
+- pair_id: will_eduardo_bolsonaro_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Eduardo Bolsonaro finish in second place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '960224'
+    market_id: '1365858'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_jay_byars_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
-  label: Will Jay Byars be the Republican Nominee for SC-01?
+- pair_id: will_eduardo_bolsonaro_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Eduardo Bolsonaro finish in third place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '960222'
+    market_id: '1365892'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_justin_myers_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
-  label: Will Justin Myers be the Republican Nominee for SC-01?
+- pair_id: will_eduardo_leite_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Eduardo Leite finish in second place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '960227'
+    market_id: '1365867'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_logan_cunningham_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
-  label: Will Logan Cunningham be the Republican Nominee for SC-01?
+- pair_id: will_eduardo_leite_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Eduardo Leite finish in third place in the first round of the 2026 Brazilian
+    presidential election?
   polymarket:
-    market_id: '960223'
+    market_id: '1365901'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_mark_brnovich_be_the_republican_nominee_for_az_01_kxsc01r_26_msan
-  label: Will Mark Brnovich be the Republican nominee for AZ-01?
+- pair_id: will_fernando_haddad_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Fernando Haddad finish in second place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '704346'
+    market_id: '1365856'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_mark_smith_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
-  label: Will Mark Smith be the Republican Nominee for SC-01?
+- pair_id: will_fernando_haddad_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Fernando Haddad finish in third place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '960229'
+    market_id: '1365890'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_nicolai_hojgaard_win_the_2026_masters_tournament_kxpgatour_mast26_nhoj
-  label: Will Nicolai Hojgaard win the 2026 Masters tournament?
+- pair_id: will_fl_vio_bolsonaro_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Flávio Bolsonaro finish in second place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '568676'
+    market_id: '1365861'
     side: 'yes'
   kalshi:
-    ticker: KXPGATOUR-MAST26-NHOJ
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_sam_mccown_be_the_republican_nominee_for_sc_01_kxsc01r_26_msan
-  label: Will Sam McCown be the Republican Nominee for SC-01?
+- pair_id: will_fl_vio_bolsonaro_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Flávio Bolsonaro finish in third place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '960226'
+    market_id: '1365895'
     side: 'yes'
   kalshi:
-    ticker: KXSC01R-26-MSAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_the_weeknd_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
-  label: Will The Weeknd be the top Spotify artist for 2026?
+- pair_id: will_geraldo_alckmin_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Geraldo Alckmin finish in second place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '995705'
+    market_id: '1365865'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-THE
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_the_weeknd_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
-  label: Will The Weeknd be the top Spotify artist for 2026?
+- pair_id: will_geraldo_alckmin_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Geraldo Alckmin finish in third place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '995705'
+    market_id: '1365899'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-KAN
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
-- pair_id: will_the_weeknd_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
-  label: Will The Weeknd be the top Spotify artist for 2026?
+- pair_id: will_jair_bolsonaro_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Jair Bolsonaro finish in second place in the first round of the 2026
+    Brazilian presidential election?
   polymarket:
-    market_id: '995705'
+    market_id: '1365855'
     side: 'yes'
   kalshi:
-    ticker: KXSPOTIFYARTISTD-26MAR31-DRA
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_jair_bolsonaro_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Jair Bolsonaro finish in third place in the first round of the 2026
+    Brazilian presidential election?
+  polymarket:
+    market_id: '1365889'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_karen_bass_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_nramkbas
+  label: Will Karen Bass win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629030'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-NRAMKBAS
+    side: 'yes'
+- pair_id: will_karen_bass_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_kbasspra
+  label: Will Karen Bass win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629030'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-KBASSPRA
+    side: 'yes'
+- pair_id: will_karen_bass_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_kbasamil
+  label: Will Karen Bass win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629030'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-KBASAMIL
+    side: 'yes'
+- pair_id: will_keiko_fujimori_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_kfujjnie
+  label: Will Keiko Fujimori win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947269'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-KFUJJNIE
+    side: 'yes'
+- pair_id: will_lady_gaga_attend_the_met_gala_kxmetgala_26_lad
+  label: Will Lady Gaga attend the Met Gala?
+  polymarket:
+    market_id: '1278415'
+    side: 'yes'
+  kalshi:
+    ticker: KXMETGALA-26-LAD
+    side: 'yes'
+- pair_id: will_luiz_in_cio_lula_da_silva_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Luiz Inácio Lula da Silva finish in third place in the first round of
+    the 2026 Brazilian presidential election?
+  polymarket:
+    market_id: '1365888'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_michelle_bolsonaro_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Michelle Bolsonaro finish in second place in the first round of the
+    2026 Brazilian presidential election?
+  polymarket:
+    market_id: '1365857'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_michelle_bolsonaro_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Michelle Bolsonaro finish in third place in the first round of the 2026
+    Brazilian presidential election?
+  polymarket:
+    market_id: '1365891'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_nithya_raman_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_nramspra
+  label: Will Nithya Raman win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629040'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-NRAMSPRA
+    side: 'yes'
+- pair_id: will_nithya_raman_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_nramkbas
+  label: Will Nithya Raman win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629040'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-NRAMKBAS
+    side: 'yes'
+- pair_id: will_nithya_raman_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_nramamil
+  label: Will Nithya Raman win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629040'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-NRAMAMIL
+    side: 'yes'
+- pair_id: will_rae_huang_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_sprarhua
+  label: Will Rae Huang win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629039'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-SPRARHUA
+    side: 'yes'
+- pair_id: will_rafael_l_pez_aliaga_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_rbelrali
+  label: Will Rafael López Aliaga win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947268'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-RBELRALI
+    side: 'yes'
+- pair_id: will_rafael_l_pez_aliaga_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_ralijnie
+  label: Will Rafael López Aliaga win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947268'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-RALIJNIE
+    side: 'yes'
+- pair_id: will_rafael_l_pez_aliaga_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_kfujrali
+  label: Will Rafael López Aliaga win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947268'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-KFUJRALI
+    side: 'yes'
+- pair_id: will_rafael_l_pez_aliaga_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_calvrali
+  label: Will Rafael López Aliaga win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947268'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-CALVRALI
+    side: 'yes'
+- pair_id: will_renan_santos_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Renan Santos finish in second place in the first round of the 2026 Brazilian
+    presidential election?
+  polymarket:
+    market_id: '1365860'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_renan_santos_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Renan Santos finish in third place in the first round of the 2026 Brazilian
+    presidential election?
+  polymarket:
+    market_id: '1365894'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_ricardo_belmont_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_rbeljnie
+  label: Will Ricardo Belmont win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947281'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-RBELJNIE
+    side: 'yes'
+- pair_id: will_ricardo_belmont_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_rbelcalv
+  label: Will Ricardo Belmont win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947281'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-RBELCALV
+    side: 'yes'
+- pair_id: will_ricardo_belmont_win_the_2026_peruvian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Ricardo Belmont win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947281'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_ricardo_belmont_win_the_2026_peruvian_presidential_election_kxperupres1r_26apr12_rbel
+  label: Will Ricardo Belmont win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947281'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES1R-26APR12-RBEL
+    side: 'yes'
+- pair_id: will_ricardo_belmont_win_the_2026_peruvian_presidential_election_kxperupres_26_rbel
+  label: Will Ricardo Belmont win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947281'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES-26-RBEL
+    side: 'yes'
+- pair_id: will_roberto_s_nchez_palomino_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_rpaljnie
+  label: Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947289'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-RPALJNIE
+    side: 'yes'
+- pair_id: will_roberto_s_nchez_palomino_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_rbelrpal
+  label: Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947289'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-RBELRPAL
+    side: 'yes'
+- pair_id: will_roberto_s_nchez_palomino_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_ralirpal
+  label: Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947289'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-RALIRPAL
+    side: 'yes'
+- pair_id: will_roberto_s_nchez_palomino_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_kfujrpal
+  label: Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947289'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-KFUJRPAL
+    side: 'yes'
+- pair_id: will_roberto_s_nchez_palomino_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_calvrpal
+  label: Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election?
+  polymarket:
+    market_id: '947289'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRESMATCHUP-26APR-CALVRPAL
+    side: 'yes'
+- pair_id: will_romeu_zema_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Romeu Zema finish in second place in the first round of the 2026 Brazilian
+    presidential election?
+  polymarket:
+    market_id: '1365863'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_romeu_zema_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Romeu Zema finish in third place in the first round of the 2026 Brazilian
+    presidential election?
+  polymarket:
+    market_id: '1365897'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_ronaldo_caiado_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Ronaldo Caiado finish in second place in the first round of the 2026
+    Brazilian presidential election?
+  polymarket:
+    market_id: '1365862'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_ronaldo_caiado_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Ronaldo Caiado finish in third place in the first round of the 2026
+    Brazilian presidential election?
+  polymarket:
+    market_id: '1365896'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_spencer_pratt_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_sprarhua
+  label: Will Spencer Pratt win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629035'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-SPRARHUA
+    side: 'yes'
+- pair_id: will_spencer_pratt_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_spraamil
+  label: Will Spencer Pratt win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629035'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-SPRAAMIL
+    side: 'yes'
+- pair_id: will_spencer_pratt_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_nramspra
+  label: Will Spencer Pratt win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629035'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-NRAMSPRA
+    side: 'yes'
+- pair_id: will_spencer_pratt_win_the_2026_los_angeles_mayoral_election_kxlamayormatchup_26jun_kbasspra
+  label: Will Spencer Pratt win the 2026 Los Angeles mayoral election?
+  polymarket:
+    market_id: '629035'
+    side: 'yes'
+  kalshi:
+    ticker: KXLAMAYORMATCHUP-26JUN-KBASSPRA
+    side: 'yes'
+- pair_id: will_tarcisio_de_freitas_finish_in_second_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Tarcisio de Freitas finish in second place in the first round of the
+    2026 Brazilian presidential election?
+  polymarket:
+    market_id: '1365853'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
+    side: 'yes'
+- pair_id: will_tarcisio_de_freitas_finish_in_third_place_in_the_first_round_of_the_2026_brazilian_presidential_election_kxperupres2nd_26mar25_2_rbel
+  label: Will Tarcisio de Freitas finish in third place in the first round of the
+    2026 Brazilian presidential election?
+  polymarket:
+    market_id: '1365887'
+    side: 'yes'
+  kalshi:
+    ticker: KXPERUPRES2ND-26MAR25-2-RBEL
     side: 'yes'
 candidate_pairs_manual_review:
-- pair_id: will_aaron_rai_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Aaron Rai win the 2026 Masters tournament?
+- pair_id: ca_river_plate_vs_ca_tucum_n_both_teams_to_score_kxmlsbtts_26apr18cinchi
+  label: 'CA River Plate vs. CA Tucumán: Both Teams to Score'
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568671'
-  polymarket_question: Will Aaron Rai win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '1425271'
+  polymarket_question: 'CA River Plate vs. CA Tucumán: Both Teams to Score'
+  kalshi_ticker: KXMLSBTTS-26APR18CINCHI
+  kalshi_question: 'Chicago Fire at Cincinnati: Both Teams to Score'
   side: 'yes'
-- pair_id: will_adam_scott_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Adam Scott win the 2026 Masters tournament?
+- pair_id: will_betty_yee_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_mmah
+  label: Will Betty Yee advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568669'
-  polymarket_question: Will Adam Scott win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '825454'
+  polymarket_question: Will Betty Yee advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV3RD-26JUN02-3-MMAH
+  kalshi_question: Will Matt Mahan finish 3rd in the 2026 California gubernatorial
+    primary?
   side: 'yes'
-- pair_id: will_akshay_bhatia_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Akshay Bhatia win the 2026 Masters tournament?
+- pair_id: will_butch_ware_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_cbia
+  label: Will Butch Ware advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568656'
-  polymarket_question: Will Akshay Bhatia win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '825473'
+  polymarket_question: Will Butch Ware advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV3RD-26JUN02-3-CBIA
+  kalshi_question: Will Chad Bianco finish 3rd in the 2026 California gubernatorial
+    primary?
   side: 'yes'
-- pair_id: will_anthony_dilorenzo_be_the_republican_nominee_for_nh_01_kxsc01r_26_msan
-  label: Will Anthony DiLorenzo be the Republican Nominee for NH-01?
+- pair_id: will_butch_ware_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_cahn
+  label: Will Butch Ware advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '960186'
-  polymarket_question: Will Anthony DiLorenzo be the Republican Nominee for NH-01?
-  kalshi_ticker: KXSC01R-26-MSAN
-  kalshi_question: Will Mark Sanford be the Republican nominee for SC-01?
+  polymarket_market_id: '825473'
+  polymarket_question: Will Butch Ware advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV3RD-26JUN02-3-CAHN
+  kalshi_question: Will Ché Ahn finish 3rd in the 2026 California gubernatorial primary?
   side: 'yes'
-- pair_id: will_bad_bunny_be_the_top_spotify_artist_for_2026_kxtopartist_26b_bts
-  label: Will Bad Bunny be the top Spotify artist for 2026?
+- pair_id: will_butch_ware_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_bwar
+  label: Will Butch Ware advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995702'
-  polymarket_question: Will Bad Bunny be the top Spotify artist for 2026?
-  kalshi_ticker: KXTOPARTIST-26B-BTS
-  kalshi_question: Who will be the top Spotify artist this year?
+  polymarket_market_id: '825473'
+  polymarket_question: Will Butch Ware advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV3RD-26JUN02-3-BWAR
+  kalshi_question: Will Butch Ware finish 3rd in the 2026 California gubernatorial
+    primary?
   side: 'yes'
-- pair_id: will_bad_bunny_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
-  label: Will Bad Bunny be the top Spotify artist for 2026?
+- pair_id: will_butch_ware_advance_from_the_2026_california_governor_primary_election_kxcagov2nd_26jun02_2_bwar
+  label: Will Butch Ware advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995702'
-  polymarket_question: Will Bad Bunny be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-THE
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  polymarket_market_id: '825473'
+  polymarket_question: Will Butch Ware advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV2ND-26JUN02-2-BWAR
+  kalshi_question: Will Butch Ware finish 2nd in the 2026 California gubernatorial
+    primary?
   side: 'yes'
-- pair_id: will_bad_bunny_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
-  label: Will Bad Bunny be the top Spotify artist for 2026?
+- pair_id: will_carlos_esp_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_kfujcalv
+  label: Will Carlos Espá win the 2026 Peruvian presidential election?
   confidence: manual_review
-  reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995702'
-  polymarket_question: Will Bad Bunny be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-KAN
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  reason: cross-venue wording is similar enough for manual review
+  polymarket_market_id: '947283'
+  polymarket_question: Will Carlos Espá win the 2026 Peruvian presidential election?
+  kalshi_ticker: KXPERUPRESMATCHUP-26APR-KFUJCALV
+  kalshi_question: Will Keiko Fujimori and Carlos Álvarez be the nominees in the 2026
+    Peru presidential election?
   side: 'yes'
-- pair_id: will_bad_bunny_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
-  label: Will Bad Bunny be the top Spotify artist for 2026?
+- pair_id: will_carlos_esp_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_calvjnie
+  label: Will Carlos Espá win the 2026 Peruvian presidential election?
   confidence: manual_review
-  reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995702'
-  polymarket_question: Will Bad Bunny be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-DRA
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  reason: cross-venue wording is similar enough for manual review
+  polymarket_market_id: '947283'
+  polymarket_question: Will Carlos Espá win the 2026 Peruvian presidential election?
+  kalshi_ticker: KXPERUPRESMATCHUP-26APR-CALVJNIE
+  kalshi_question: Will Carlos Álvarez and Jorge Nieto be the nominees in the 2026
+    Peru presidential election?
   side: 'yes'
-- pair_id: will_beyonc_be_the_top_spotify_artist_for_2026_kxtopartist_26b_bts
-  label: Will Beyoncé be the top Spotify artist for 2026?
+- pair_id: will_carlos_lvarez_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_rbelcalv
+  label: Will Carlos Álvarez win the 2026 Peruvian presidential election?
   confidence: manual_review
-  reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995711'
-  polymarket_question: Will Beyoncé be the top Spotify artist for 2026?
-  kalshi_ticker: KXTOPARTIST-26B-BTS
-  kalshi_question: Who will be the top Spotify artist this year?
+  reason: cross-venue wording is similar enough for manual review
+  polymarket_market_id: '947271'
+  polymarket_question: Will Carlos Álvarez win the 2026 Peruvian presidential election?
+  kalshi_ticker: KXPERUPRESMATCHUP-26APR-RBELCALV
+  kalshi_question: Will Ricardo Belmont and Carlos Álvarez be the nominees in the
+    2026 Peru presidential election?
   side: 'yes'
-- pair_id: will_billy_horschel_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Billy Horschel win the 2026 Masters tournament?
+- pair_id: will_carlos_lvarez_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_kfujcalv
+  label: Will Carlos Álvarez win the 2026 Peruvian presidential election?
   confidence: manual_review
-  reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568673'
-  polymarket_question: Will Billy Horschel win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  reason: cross-venue wording is similar enough for manual review
+  polymarket_market_id: '947271'
+  polymarket_question: Will Carlos Álvarez win the 2026 Peruvian presidential election?
+  kalshi_ticker: KXPERUPRESMATCHUP-26APR-KFUJCALV
+  kalshi_question: Will Keiko Fujimori and Carlos Álvarez be the nominees in the 2026
+    Peru presidential election?
   side: 'yes'
-- pair_id: will_brandon_sowers_be_the_republican_nominee_for_az_01_kxsc01r_26_msan
-  label: Will Brandon Sowers be the Republican nominee for AZ-01?
+- pair_id: will_carlos_lvarez_win_the_2026_peruvian_presidential_election_kxperupresmatchup_26apr_calvrali
+  label: Will Carlos Álvarez win the 2026 Peruvian presidential election?
   confidence: manual_review
-  reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '704352'
-  polymarket_question: Will Brandon Sowers be the Republican nominee for AZ-01?
-  kalshi_ticker: KXSC01R-26-MSAN
-  kalshi_question: Will Mark Sanford be the Republican nominee for SC-01?
+  reason: cross-venue wording is similar enough for manual review
+  polymarket_market_id: '947271'
+  polymarket_question: Will Carlos Álvarez win the 2026 Peruvian presidential election?
+  kalshi_ticker: KXPERUPRESMATCHUP-26APR-CALVRALI
+  kalshi_question: Will Carlos Álvarez and Rafael López Aliaga be the nominees in
+    the 2026 Peru presidential election?
   side: 'yes'
-- pair_id: will_brian_cole_be_the_republican_nominee_for_nh_01_kxsc01r_26_msan
-  label: Will Brian Cole be the Republican Nominee for NH-01?
+- pair_id: will_chad_bianco_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_cbia
+  label: Will Chad Bianco advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '960185'
-  polymarket_question: Will Brian Cole be the Republican Nominee for NH-01?
-  kalshi_ticker: KXSC01R-26-MSAN
-  kalshi_question: Will Mark Sanford be the Republican nominee for SC-01?
+  polymarket_market_id: '825457'
+  polymarket_question: Will Chad Bianco advance from the 2026 California Governor
+    primary election?
+  kalshi_ticker: KXCAGOV3RD-26JUN02-3-CBIA
+  kalshi_question: Will Chad Bianco finish 3rd in the 2026 California gubernatorial
+    primary?
   side: 'yes'
-- pair_id: will_brian_harman_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Brian Harman win the 2026 Masters tournament?
+- pair_id: will_ch_ahn_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_cbia
+  label: Will Ché Ahn advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568680'
-  polymarket_question: Will Brian Harman win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '825456'
+  polymarket_question: Will Ché Ahn advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV3RD-26JUN02-3-CBIA
+  kalshi_question: Will Chad Bianco finish 3rd in the 2026 California gubernatorial
+    primary?
   side: 'yes'
-- pair_id: will_brooks_koepka_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Brooks Koepka win the 2026 Masters tournament?
+- pair_id: will_ch_ahn_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_cahn
+  label: Will Ché Ahn advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568638'
-  polymarket_question: Will Brooks Koepka win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '825456'
+  polymarket_question: Will Ché Ahn advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV3RD-26JUN02-3-CAHN
+  kalshi_question: Will Ché Ahn finish 3rd in the 2026 California gubernatorial primary?
   side: 'yes'
-- pair_id: will_bruno_mars_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
-  label: Will Bruno Mars be the top Spotify artist for 2026?
+- pair_id: will_ch_ahn_advance_from_the_2026_california_governor_primary_election_kxcagov3rd_26jun02_3_bwar
+  label: Will Ché Ahn advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995707'
-  polymarket_question: Will Bruno Mars be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-THE
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  polymarket_market_id: '825456'
+  polymarket_question: Will Ché Ahn advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV3RD-26JUN02-3-BWAR
+  kalshi_question: Will Butch Ware finish 3rd in the 2026 California gubernatorial
+    primary?
   side: 'yes'
-- pair_id: will_bruno_mars_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
-  label: Will Bruno Mars be the top Spotify artist for 2026?
+- pair_id: will_ch_ahn_advance_from_the_2026_california_governor_primary_election_kxcagov2nd_26jun02_2_cahn
+  label: Will Ché Ahn advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995707'
-  polymarket_question: Will Bruno Mars be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-KAN
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  polymarket_market_id: '825456'
+  polymarket_question: Will Ché Ahn advance from the 2026 California Governor primary
+    election?
+  kalshi_ticker: KXCAGOV2ND-26JUN02-2-CAHN
+  kalshi_question: Will Ché Ahn finish 2nd in the 2026 California gubernatorial primary?
   side: 'yes'
-- pair_id: will_bruno_mars_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
-  label: Will Bruno Mars be the top Spotify artist for 2026?
+- pair_id: will_cory_booker_be_the_democratic_nominee_for_senate_in_new_jersey_kxvpresnomd_28_cboo
+  label: Will Cory Booker be the Democratic nominee for Senate in New Jersey?
   confidence: manual_review
-  reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995707'
-  polymarket_question: Will Bruno Mars be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-DRA
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  reason: similar subject future wording
+  polymarket_market_id: '706155'
+  polymarket_question: Will Cory Booker be the Democratic nominee for Senate in New
+    Jersey?
+  kalshi_ticker: KXVPRESNOMD-28-CBOO
+  kalshi_question: Will Cory Booker be the nominee for the Vice Presidency for the
+    Democratic party?
   side: 'yes'
-- pair_id: will_bryson_dechambeau_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Bryson Dechambeau win the 2026 Masters tournament?
+- pair_id: will_drake_have_a_1_song_on_the_billboard_hot_100_in_2026_kxbbchartpositionsong_26apr25beh_1
+  label: 'Will Drake have a #1 song on the Billboard Hot 100 in 2026?'
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568631'
-  polymarket_question: Will Bryson Dechambeau win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '1130868'
+  polymarket_question: 'Will Drake have a #1 song on the Billboard Hot 100 in 2026?'
+  kalshi_ticker: KXBBCHARTPOSITIONSONG-26APR25BEH-1
+  kalshi_question: 'Will BE HER be #1 on the Billboard Hot 100 during the week of
+    Apr 25, 2026'
   side: 'yes'
-- pair_id: will_bubba_watson_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Bubba Watson win the 2026 Masters tournament?
+- pair_id: will_ed_sheeran_have_a_1_song_on_the_billboard_hot_100_in_2026_kxbbchartpositionsong_26apr25beh_4
+  label: 'Will Ed Sheeran have a #1 song on the Billboard Hot 100 in 2026?'
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568684'
-  polymarket_question: Will Bubba Watson win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '1130869'
+  polymarket_question: 'Will Ed Sheeran have a #1 song on the Billboard Hot 100 in
+    2026?'
+  kalshi_ticker: KXBBCHARTPOSITIONSONG-26APR25BEH-4
+  kalshi_question: 'Will BE HER be #4 on the Billboard Hot 100 during the week of
+    Apr 25, 2026'
   side: 'yes'
-- pair_id: will_byeong_hun_an_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Byeong Hun An win the 2026 Masters tournament?
+- pair_id: will_ed_sheeran_have_a_1_song_on_the_billboard_hot_100_in_2026_kxbbchartpositionsong_26apr25beh_3
+  label: 'Will Ed Sheeran have a #1 song on the Billboard Hot 100 in 2026?'
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568682'
-  polymarket_question: Will Byeong Hun An win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '1130869'
+  polymarket_question: 'Will Ed Sheeran have a #1 song on the Billboard Hot 100 in
+    2026?'
+  kalshi_ticker: KXBBCHARTPOSITIONSONG-26APR25BEH-3
+  kalshi_question: 'Will BE HER be #3 on the Billboard Hot 100 during the week of
+    Apr 25, 2026'
   side: 'yes'
-- pair_id: will_cameron_smith_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Cameron Smith win the 2026 Masters tournament?
+- pair_id: will_ed_sheeran_have_a_1_song_on_the_billboard_hot_100_in_2026_kxbbchartpositionsong_26apr25beh_2
+  label: 'Will Ed Sheeran have a #1 song on the Billboard Hot 100 in 2026?'
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568644'
-  polymarket_question: Will Cameron Smith win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '1130869'
+  polymarket_question: 'Will Ed Sheeran have a #1 song on the Billboard Hot 100 in
+    2026?'
+  kalshi_ticker: KXBBCHARTPOSITIONSONG-26APR25BEH-2
+  kalshi_question: 'Will BE HER be #2 on the Billboard Hot 100 during the week of
+    Apr 25, 2026'
   side: 'yes'
-- pair_id: will_cameron_young_win_the_2026_masters_tournament_kxpgatour_mast26_gwoo
-  label: Will Cameron Young win the 2026 Masters tournament?
+- pair_id: will_ed_sheeran_have_a_1_song_on_the_billboard_hot_100_in_2026_kxbbchartpositionsong_26apr25beh_1
+  label: 'Will Ed Sheeran have a #1 song on the Billboard Hot 100 in 2026?'
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '568668'
-  polymarket_question: Will Cameron Young win the 2026 Masters tournament?
-  kalshi_ticker: KXPGATOUR-MAST26-GWOO
-  kalshi_question: Will Gary Woodland win the Masters Tournament?
+  polymarket_market_id: '1130869'
+  polymarket_question: 'Will Ed Sheeran have a #1 song on the Billboard Hot 100 in
+    2026?'
+  kalshi_ticker: KXBBCHARTPOSITIONSONG-26APR25BEH-1
+  kalshi_question: 'Will BE HER be #1 on the Billboard Hot 100 during the week of
+    Apr 25, 2026'
   side: 'yes'
-- pair_id: will_chappell_roan_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_the
-  label: Will Chappell Roan be the top Spotify artist for 2026?
+- pair_id: will_eric_swalwell_advance_from_the_2026_california_governor_primary_election_kxcagovmatchup_26jun_eswatste
+  label: Will Eric Swalwell advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995710'
-  polymarket_question: Will Chappell Roan be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-THE
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  polymarket_market_id: '825451'
+  polymarket_question: Will Eric Swalwell advance from the 2026 California Governor
+    primary election?
+  kalshi_ticker: KXCAGOVMATCHUP-26JUN-ESWATSTE
+  kalshi_question: Will Eric Swalwell and Tom Steyer be the nominees in the 2026 California
+    gubernatorial primary?
   side: 'yes'
-- pair_id: will_chappell_roan_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_kan
-  label: Will Chappell Roan be the top Spotify artist for 2026?
+- pair_id: will_eric_swalwell_advance_from_the_2026_california_governor_primary_election_kxcagovmatchup_26jun_eswammah
+  label: Will Eric Swalwell advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995710'
-  polymarket_question: Will Chappell Roan be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-KAN
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  polymarket_market_id: '825451'
+  polymarket_question: Will Eric Swalwell advance from the 2026 California Governor
+    primary election?
+  kalshi_ticker: KXCAGOVMATCHUP-26JUN-ESWAMMAH
+  kalshi_question: Will Eric Swalwell and Matt Mahan be the nominees in the 2026 California
+    gubernatorial primary?
   side: 'yes'
-- pair_id: will_chappell_roan_be_the_top_spotify_artist_for_2026_kxspotifyartistd_26mar31_dra
-  label: Will Chappell Roan be the top Spotify artist for 2026?
+- pair_id: will_eric_swalwell_advance_from_the_2026_california_governor_primary_election_kxcagovmatchup_26jun_eswakpor
+  label: Will Eric Swalwell advance from the 2026 California Governor primary election?
   confidence: manual_review
   reason: same family with moderate normalized-token overlap
-  polymarket_market_id: '995710'
-  polymarket_question: Will Chappell Roan be the top Spotify artist for 2026?
-  kalshi_ticker: KXSPOTIFYARTISTD-26MAR31-DRA
-  kalshi_question: Top USA Artist on Spotify on Mar 31, 2026?
+  polymarket_market_id: '825451'
+  polymarket_question: Will Eric Swalwell advance from the 2026 California Governor
+    primary election?
+  kalshi_ticker: KXCAGOVMATCHUP-26JUN-ESWAKPOR
+  kalshi_question: Will Eric Swalwell and Katie Porter be the nominees in the 2026
+    California gubernatorial primary?
   side: 'yes'

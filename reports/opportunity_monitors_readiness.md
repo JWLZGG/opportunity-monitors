@@ -1,6 +1,6 @@
 # Opportunity Monitors Readiness Report
 
-Generated at: 2026-03-31T05:16:20.331603+00:00
+Generated at: 2026-04-13T06:07:44.133993+00:00
 
 ## Overall
 
@@ -10,9 +10,9 @@ Generated at: 2026-03-31T05:16:20.331603+00:00
 ## Crypto
 
 - Status: PASS
-- Successful cycles: 3 / 6
+- Successful cycles: 25 / 28
 - Latest books total: 15
-- Avg books total: 10
+- Avg books total: 13.929
 - Replayable rows: 36
 - False-positive rate near 1 second: 1.0
 - Opportunity half-life (seconds): 0.25
@@ -20,11 +20,14 @@ Generated at: 2026-03-31T05:16:20.331603+00:00
 ## Prediction
 
 - Status: PASS
-- Successful cycles: 5 / 7
-- Latest market coverage: 19591
+- Successful cycles: 10 / 13
+- Latest market coverage: 19564
 - Max market coverage: 19591
-- Latest matched pairs: 22
-- Flag types: [('cross_venue_divergence', 4), ('complement_sanity', 2)]
+- Latest matched pairs: 61
+- Replayable rows: 9
+- False-positive rate near 1 second: 0.0
+- Opportunity half-life (seconds): None
+- Flag types: [('cross_venue_divergence', 60), ('basket_constraint', 4), ('complement_sanity', 2)]
 
 ## Gates
 
@@ -33,6 +36,7 @@ Generated at: 2026-03-31T05:16:20.331603+00:00
 - Prediction run evidence: PASS
 - Prediction coverage: PASS
 - Prediction matched pairs: PASS
+- Prediction replay evidence: PASS
 - Prediction detector diversity: PASS
 
 ## Next Actions

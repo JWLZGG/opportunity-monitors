@@ -12,6 +12,10 @@ from opportunity_monitors.common import append_jsonl, ensure_dir, load_yaml, utc
 from src.config.scanner_fee_config import get_default_fee_config
 from src.detect.kalshi_live_complement import scan_kalshi_complements
 from src.detect.logging_runner import build_synthetic_flags
+from src.detect.polymarket_live_basket import (
+    discover_basket_families,
+    scan_polymarket_basket_constraints,
+)
 from src.detect.polymarket_live_complement import scan_polymarket_complements
 from src.detect.polymarket_live_crossvenue import scan_matched_crossvenue_pairs
 from src.ingest.kalshi_current import PROCESSED_PATH as KALSHI_CURRENT_PATH
@@ -44,9 +48,12 @@ class PredictionRunEvent:
     polymarket_complement_flags: int
     kalshi_complement_flags: int
     crossvenue_flags: int
+    basket_flags: int
     flags_emitted: int
     polymarket_snapshot_output_path: str | None
     crossvenue_snapshot_output_path: str | None
+    kalshi_snapshot_output_path: str | None
+    basket_snapshot_output_path: str | None
     error: str | None
 
 
@@ -109,6 +116,8 @@ def _detector_name(flag: dict[str, Any]) -> str:
     flag_type = str(flag.get("flag_type") or "")
     if flag_type == "cross_venue_divergence":
         return "crossvenue_divergence"
+    if flag_type == "basket_constraint":
+        return "basket_constraint"
 
     venue = str(flag.get("venue_a") or "")
     if venue == "polymarket":
@@ -177,9 +186,22 @@ def _log_flags(
     source: str,
     polymarket_snapshot_output_path: str | None,
     crossvenue_snapshot_output_path: str | None,
+    kalshi_snapshot_output_path: str | None,
+    basket_snapshot_output_path: str | None,
 ) -> None:
     for flag in flags:
         detected_ts_utc = utc_now_iso()
+        payload = dict(flag)
+        flag_type = str(payload.get("flag_type") or "")
+        venue_a = str(payload.get("venue_a") or "")
+        if flag_type == "cross_venue_divergence":
+            snapshot_output_path = crossvenue_snapshot_output_path or polymarket_snapshot_output_path
+        elif flag_type == "basket_constraint":
+            snapshot_output_path = basket_snapshot_output_path
+        elif flag_type == "complement_sanity" and venue_a == "kalshi":
+            snapshot_output_path = kalshi_snapshot_output_path
+        else:
+            snapshot_output_path = polymarket_snapshot_output_path
         append_jsonl(
             path,
             {
@@ -189,12 +211,14 @@ def _log_flags(
                 "monitor": "prediction_market",
                 "detector": _detector_name(flag),
                 "snapshot_cycle_index": cycle_index,
-                "snapshot_output_path": crossvenue_snapshot_output_path or polymarket_snapshot_output_path,
+                "snapshot_output_path": snapshot_output_path,
                 "snapshot_refs": {
                     "polymarket_complement_snapshot": polymarket_snapshot_output_path,
                     "crossvenue_snapshot": crossvenue_snapshot_output_path,
+                    "kalshi_snapshot": kalshi_snapshot_output_path,
+                    "basket_snapshot": basket_snapshot_output_path,
                 },
-                **flag,
+                **payload,
             },
         )
 
@@ -245,6 +269,9 @@ def _run_live_cycle(config: dict[str, Any], cycle_start_utc: str) -> dict[str, A
             max(50, int(config.get("polymarket_orderbook_limit_markets", 100))),
         )
     )
+    basket_target_size = float(config.get("basket_target_size", 1.0))
+    basket_threshold_bps = float(config.get("basket_threshold_bps", 0.0))
+    basket_family_specs = config.get("basket_family_specs", [])
 
     retry_call(
         lambda: run_polymarket_current_ingestion(
@@ -256,15 +283,22 @@ def _run_live_cycle(config: dict[str, Any], cycle_start_utc: str) -> dict[str, A
         backoff_seconds=backoff_seconds,
         backoff_multiplier=backoff_multiplier,
     )
-    retry_call(
+    kalshi_ingestion = retry_call(
         lambda: run_kalshi_current_ingestion(
             limit=crossvenue_kalshi_limit,
             max_pages=crossvenue_kalshi_max_pages,
             max_markets=crossvenue_kalshi_max_markets,
+            snapshot_ts_utc=cycle_start_utc,
+            persist_snapshot_copy=True,
         ),
         retries=retries,
         backoff_seconds=backoff_seconds,
         backoff_multiplier=backoff_multiplier,
+    )
+    kalshi_snapshot_output_path = (
+        str(kalshi_ingestion.get("snapshot_output_path"))
+        if kalshi_ingestion.get("snapshot_output_path")
+        else None
     )
 
     high_confidence, manual_review, source_info = discover_candidate_pairs()
@@ -276,13 +310,18 @@ def _run_live_cycle(config: dict[str, Any], cycle_start_utc: str) -> dict[str, A
         lambda: run_polymarket_orderbook_ingestion(
             limit_markets=polymarket_complement_limit_markets,
             snapshot_ts_utc=cycle_start_utc,
+            snapshot_label="complement",
             persist_snapshot_copy=True,
         ),
         retries=retries,
         backoff_seconds=backoff_seconds,
         backoff_multiplier=backoff_multiplier,
     )
-    polymarket_snapshot_output_path = str(polymarket_ingestion.get("snapshot_output_path"))
+    polymarket_snapshot_output_path = (
+        str(polymarket_ingestion.get("snapshot_output_path"))
+        if polymarket_ingestion.get("snapshot_output_path")
+        else None
+    )
     polymarket_flags, _ = scan_polymarket_complements(
         path=Path(polymarket_snapshot_output_path),
         target_size=polymarket_complement_target_size,
@@ -304,13 +343,18 @@ def _run_live_cycle(config: dict[str, Any], cycle_start_utc: str) -> dict[str, A
                 limit_markets=None,
                 market_ids=matched_market_ids,
                 snapshot_ts_utc=cycle_start_utc,
+                snapshot_label="crossvenue",
                 persist_snapshot_copy=True,
             ),
             retries=retries,
             backoff_seconds=backoff_seconds,
             backoff_multiplier=backoff_multiplier,
         )
-        crossvenue_snapshot_output_path = str(crossvenue_ingestion.get("snapshot_output_path"))
+        crossvenue_snapshot_output_path = (
+            str(crossvenue_ingestion.get("snapshot_output_path"))
+            if crossvenue_ingestion.get("snapshot_output_path")
+            else None
+        )
         crossvenue_flags, _ = scan_matched_crossvenue_pairs(
             polymarket_orderbooks_path=Path(crossvenue_snapshot_output_path),
             target_size=crossvenue_target_size,
@@ -318,8 +362,47 @@ def _run_live_cycle(config: dict[str, Any], cycle_start_utc: str) -> dict[str, A
             fee_config=FEE_CONFIG,
         )
 
+    basket_snapshot_output_path: str | None = None
+    basket_flags: list[dict[str, Any]] = []
+    basket_families = discover_basket_families(
+        basket_family_specs if isinstance(basket_family_specs, list) else []
+    )
+    basket_market_ids = sorted(
+        {
+            str(market["market_id"])
+            for family in basket_families
+            for market in family.get("markets", [])
+            if isinstance(market, dict) and market.get("market_id") is not None
+        }
+    )
+    if basket_market_ids:
+        basket_ingestion = retry_call(
+            lambda: run_polymarket_orderbook_ingestion(
+                limit_markets=None,
+                market_ids=basket_market_ids,
+                snapshot_ts_utc=cycle_start_utc,
+                snapshot_label="basket",
+                persist_snapshot_copy=True,
+            ),
+            retries=retries,
+            backoff_seconds=backoff_seconds,
+            backoff_multiplier=backoff_multiplier,
+        )
+        basket_snapshot_output_path = (
+            str(basket_ingestion.get("snapshot_output_path"))
+            if basket_ingestion.get("snapshot_output_path")
+            else None
+        )
+        basket_flags, _ = scan_polymarket_basket_constraints(
+            orderbooks_path=Path(basket_snapshot_output_path),
+            families=basket_families,
+            target_size=basket_target_size,
+            threshold_bps=basket_threshold_bps,
+            fee_config=FEE_CONFIG,
+        )
+
     return {
-        "flags": polymarket_flags + kalshi_flags + crossvenue_flags,
+        "flags": polymarket_flags + kalshi_flags + crossvenue_flags + basket_flags,
         "polymarket_current_markets": _safe_parquet_row_count(POLYMARKET_CURRENT_PATH),
         "polymarket_orderbook_markets": _safe_unique_parquet_count(
             polymarket_snapshot_output_path,
@@ -330,8 +413,11 @@ def _run_live_cycle(config: dict[str, Any], cycle_start_utc: str) -> dict[str, A
         "polymarket_complement_flags": len(polymarket_flags),
         "kalshi_complement_flags": len(kalshi_flags),
         "crossvenue_flags": len(crossvenue_flags),
+        "basket_flags": len(basket_flags),
         "polymarket_snapshot_output_path": polymarket_snapshot_output_path,
         "crossvenue_snapshot_output_path": crossvenue_snapshot_output_path,
+        "kalshi_snapshot_output_path": kalshi_snapshot_output_path,
+        "basket_snapshot_output_path": basket_snapshot_output_path,
     }
 
 
@@ -354,8 +440,11 @@ def run_monitor_cycle(
     polymarket_complement_flags = 0
     kalshi_complement_flags = 0
     crossvenue_flags = 0
+    basket_flags = 0
     polymarket_snapshot_output_path: str | None = None
     crossvenue_snapshot_output_path: str | None = None
+    kalshi_snapshot_output_path: str | None = None
+    basket_snapshot_output_path: str | None = None
     error_msg = None
 
     try:
@@ -371,8 +460,11 @@ def run_monitor_cycle(
             polymarket_complement_flags = int(live["polymarket_complement_flags"])
             kalshi_complement_flags = int(live["kalshi_complement_flags"])
             crossvenue_flags = int(live["crossvenue_flags"])
+            basket_flags = int(live["basket_flags"])
             polymarket_snapshot_output_path = live["polymarket_snapshot_output_path"]
             crossvenue_snapshot_output_path = live["crossvenue_snapshot_output_path"]
+            kalshi_snapshot_output_path = live["kalshi_snapshot_output_path"]
+            basket_snapshot_output_path = live["basket_snapshot_output_path"]
 
         if flags:
             _write_ranked_snapshot(flags, paths["ranked_snapshot_path"])
@@ -384,6 +476,8 @@ def run_monitor_cycle(
             source=mode,
             polymarket_snapshot_output_path=polymarket_snapshot_output_path,
             crossvenue_snapshot_output_path=crossvenue_snapshot_output_path,
+            kalshi_snapshot_output_path=kalshi_snapshot_output_path,
+            basket_snapshot_output_path=basket_snapshot_output_path,
         )
     except Exception as exc:
         error_msg = str(exc)
@@ -410,9 +504,12 @@ def run_monitor_cycle(
         polymarket_complement_flags=polymarket_complement_flags,
         kalshi_complement_flags=kalshi_complement_flags,
         crossvenue_flags=crossvenue_flags,
+        basket_flags=basket_flags,
         flags_emitted=len(flags),
         polymarket_snapshot_output_path=polymarket_snapshot_output_path,
         crossvenue_snapshot_output_path=crossvenue_snapshot_output_path,
+        kalshi_snapshot_output_path=kalshi_snapshot_output_path,
+        basket_snapshot_output_path=basket_snapshot_output_path,
         error=error_msg,
     )
     append_jsonl(paths["run_log_path"], asdict(event))

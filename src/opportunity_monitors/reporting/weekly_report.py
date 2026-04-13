@@ -135,12 +135,23 @@ def build_weekly_report(config: dict[str, Any]) -> str:
     prediction_runs = _operational_rows(read_jsonl(
         base_dir / str(prediction_cfg.get("run_log_path", "logs/prediction_monitor_runs.jsonl"))
     ))
+    prediction_replay = read_json(
+        base_dir / str(
+            prediction_cfg.get(
+                "replay_summary_path",
+                "artifacts/outputs/replay_prediction_summary.json",
+            )
+        )
+    )
 
     crypto = _edge_summary(crypto_flags)
     crypto["replayable_rows"] = crypto_replay.get("replayable_rows") if crypto_replay else 0
     crypto["half_life_seconds"] = crypto_replay.get("half_life_seconds") if crypto_replay else None
     crypto["false_positive_rate_1s"] = _nearest_false_positive_rate(crypto_replay)
     prediction = _prediction_summary(prediction_flags, prediction_runs)
+    prediction["replayable_rows"] = prediction_replay.get("replayable_rows") if prediction_replay else 0
+    prediction["half_life_seconds"] = prediction_replay.get("half_life_seconds") if prediction_replay else None
+    prediction["false_positive_rate_1s"] = _nearest_false_positive_rate(prediction_replay)
 
     rules = config.get("recommendation_rules", {})
     min_replayable_rows = int(rules.get("min_replayable_rows", 20))
@@ -209,6 +220,7 @@ def build_weekly_report(config: dict[str, Any]) -> str:
         f"- Prediction flags: {prediction['flag_count']}",
         f"- Prediction max market coverage: {prediction['max_market_coverage']}",
         f"- Prediction latest matched pairs: {prediction['latest_matched_pairs_total']}",
+        f"- Prediction replayable rows: {prediction['replayable_rows']}",
         "",
         "## Crypto arbitrage monitor",
         "",
@@ -228,6 +240,8 @@ def build_weekly_report(config: dict[str, Any]) -> str:
         f"- Latest market coverage: {prediction['latest_market_coverage']}",
         f"- Latest Polymarket orderbook markets: {prediction['latest_polymarket_orderbook_markets']}",
         f"- Coverage-target-met runs: {prediction['coverage_target_met_runs']} of {prediction['run_count']}",
+        f"- False-positive rate near 1 second: {prediction['false_positive_rate_1s']}",
+        f"- Opportunity half-life (seconds): {prediction['half_life_seconds']}",
         f"- Flag types: {prediction['flag_type_breakdown']}",
         f"- Top markets by flags: {prediction['top_markets']}",
         "",
@@ -237,8 +251,8 @@ def build_weekly_report(config: dict[str, Any]) -> str:
         "",
         "## Notes",
         "",
-        "- Crypto false-positive rate and half-life currently come from the replayable crypto order book log.",
-        "- Prediction logs now feed the shared weekly report, but latency replay is still only implemented for crypto in this repo.",
+        "- Crypto false-positive rate and half-life come from replayed crypto order book snapshots.",
+        "- Prediction false-positive rate and half-life come from replayed prediction monitor snapshots when replayable rows exist.",
         "- Horizon One decision prompts are editable in `configs/opportunity_monitors.yaml`.",
         "",
     ]

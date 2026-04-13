@@ -9,6 +9,7 @@ crypto:
 prediction:
   opportunity_log_path: logs/prediction_monitor_opportunities.jsonl
   run_log_path: logs/prediction_monitor_runs.jsonl
+  replay_summary_path: artifacts/outputs/replay_prediction_summary.json
 horizon_one_decisions:
   - id: expand_crypto_universe
     title: Expand crypto universe
@@ -33,3 +34,4 @@ readiness_rules:
   prediction_min_market_coverage: 50
   prediction_min_detector_types: 2
   prediction_min_matched_pairs: 1
+  prediction_min_replayable_rows: 1

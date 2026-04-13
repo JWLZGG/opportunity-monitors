@@ -299,7 +299,14 @@ def scan_matched_crossvenue_pairs(
                 continue
 
             usable_paths += 1
-            flags.append(flag_to_dict(flag))
+            flag_dict = flag_to_dict(flag)
+            flag_dict["pair_metadata"] = {
+                "pair_id": pair_id,
+                "label": pair.get("label"),
+                "polymarket": dict(pair.get("polymarket", {})),
+                "kalshi": dict(pair.get("kalshi", {})),
+            }
+            flags.append(flag_dict)
 
         if usable_paths > 0:
             stats["pairs_with_usable_buy_sell_paths"] += 1

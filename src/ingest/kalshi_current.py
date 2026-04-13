@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import shutil
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -12,6 +14,7 @@ from src.utils.time_utils import to_utc_timestamp
 
 RAW_DIR = Path("data/raw/kalshi")
 PROCESSED_PATH = Path("data/processed/kalshi_markets_current.parquet")
+SNAPSHOT_DIR = Path("data/processed/kalshi_markets_current_snapshots")
 BASE_URL = os.getenv(
     "KALSHI_BASE_URL",
     "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -119,6 +122,18 @@ def normalize_market(raw: dict[str, Any]) -> dict[str, Any]:
         "raw_market": raw,
     }
 
+
+def _snapshot_name(snapshot_ts_utc: str | None = None) -> str:
+    stamp = (
+        (snapshot_ts_utc or datetime.now(UTC).isoformat())
+        .replace("-", "")
+        .replace(":", "")
+        .replace("+00:00", "Z")
+        .replace(".", "")
+    )
+    return f"kalshi_markets_current_{stamp}.parquet"
+
+
 def filter_candidate_markets(df: pd.DataFrame) -> pd.DataFrame:
     out = df.copy()
 
@@ -147,9 +162,12 @@ def run_kalshi_current_ingestion(
     limit: int = 1000,
     max_pages: int = 5,
     max_markets: int = 5000,
-) -> None:
+    snapshot_ts_utc: str | None = None,
+    persist_snapshot_copy: bool = True,
+) -> dict[str, str]:
     ensure_dir(RAW_DIR)
     ensure_dir(PROCESSED_PATH.parent)
+    ensure_dir(SNAPSHOT_DIR)
 
     raw_markets = fetch_current_markets(
         limit=limit,
@@ -167,9 +185,21 @@ def run_kalshi_current_ingestion(
 
     write_parquet(df, PROCESSED_PATH)
 
+    snapshot_path = PROCESSED_PATH
+    if persist_snapshot_copy:
+        snapshot_path = SNAPSHOT_DIR / _snapshot_name(snapshot_ts_utc)
+        shutil.copyfile(PROCESSED_PATH, snapshot_path)
+
     print(f"[OK] Saved current Kalshi markets to {RAW_DIR / 'current_markets.json'}")
     print(f"[OK] Saved normalized parquet to {PROCESSED_PATH}")
+    if persist_snapshot_copy:
+        print(f"[OK] Saved timestamped parquet snapshot to {snapshot_path}")
     print(f"[INFO] Rows written: {len(df)}")
+
+    return {
+        "current_output_path": str(PROCESSED_PATH),
+        "snapshot_output_path": str(snapshot_path),
+    }
 
 
 if __name__ == "__main__":
