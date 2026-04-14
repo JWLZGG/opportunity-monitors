@@ -44,9 +44,9 @@ make readiness_report
 ## Four-week plan
 
 1. Week 1: stand up live ingestion, normalisation and structured logs for both monitors.
-2. Week 2: tighten executable pricing, ranked opportunity output, and scanner reliability.
-3. Week 3: validate replay quality, false positives, and half-life reporting.
-4. Week 4: review metrics, tune thresholds, and decide whether to widen coverage or deepen capture.
+2. Week 2: tighten executable pricing, ranked opportunity output and scanner reliability.
+3. Week 3: validate replay quality, false positives and half-life reporting.
+4. Week 4: review metrics, tune thresholds and decide whether to widen coverage or deepen capture.
 
 ## Notes
 
